@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="username" placeholder="Enter name">
+    <button onclick="addData()">Add user</button>
+    <h1 id="content"> </h1>
+
+
+    <script>
+    let name1="Atchaya";
+    let name2="Atchaya";
+    let name3="Atchaya";
+    let name4="Atchaya";
+
+    let a=5;
+    let b=6;
+    console.log(a+b);
+    document.write("<h1>" + (a+b) + "</h1>");
+    document.write(`<h1>${a+b}</h1>`);
+    let data=[1,2,3,4,5];
+    let names=[["Atc","Atch","Atcha","Atchaya"],[1,2,3,4,5]];
+    data.push(6);
+    data.pop();
+    data.shift();
+    data.unshift(0);
+    console.log(data[3]);
+    document.writeln(data);
+    document.writeln(data.length);
+
+    let userdata=[];
+    let index=0;
+    function addData(){
+        let value=document.getElementById("username").value;
+        userdata.push(value);
+        document.getElementById("content").innerHTML=userdata[index];
+
+      
+    }
+    </script>
+</body>
+</html>

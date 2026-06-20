@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+        }
+        .Grid{
+            background-color: rgb(255, 255, 255);
+            display: grid;
+            height:100vh;
+            grid-template-columns: repeat(auto-fit ,minmax(200px,1fr));
+            grid-template-rows: 1fr;
+            gap:30px;
+            padding: 30px;
+            align-content: center;
+
+        }
+        .Box{
+         border-radius: 30px;
+         aspect-ratio: 1/1;
+
+        }
+        .Box img{
+            width:100%;
+            height:100%;
+            border-radius: 30px;
+            object-fit: cover;
+        }
+         
+        .h1{
+            text-align: center;
+            font-size: xx-large;
+        }
+    </style>
+</head>
+<body>
+    <h1>Product</h1>
+    <div class="Grid">
+        <div class="Box"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4P2NG-KfPy9Bj-Q-J5OVlNtPsXLTxctuqcg&s" alt="Images">
+            
+        </div>
+
+        <div class="Box"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4P2NG-KfPy9Bj-Q-J5OVlNtPsXLTxctuqcg&s" alt="Images">
+            
+        </div>
+
+        <div class="Box"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4P2NG-KfPy9Bj-Q-J5OVlNtPsXLTxctuqcg&s" alt="Images">
+            
+        </div>
+        
+        <div class="Box"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4P2NG-KfPy9Bj-Q-J5OVlNtPsXLTxctuqcg&s" alt="Images">
+            
+        </div>
+
+        <div class="Box"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4P2NG-KfPy9Bj-Q-J5OVlNtPsXLTxctuqcg&s" alt="Images">
+            
+        </div>
+    </div>
+</body>
+</html>
